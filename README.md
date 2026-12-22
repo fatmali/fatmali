@@ -1,6 +1,6 @@
 <div align="center"> 👋 Hi, I'm Fatma
 
- Senior Software Engineer @ Microsoft  
+ Senior Software Engineer @ Proton, ex-Microsoft  
  🎓 Masters in Computer Science @ Georgia Tech  
  🤖 Building AI things that occasionally work on the first try.
 <p align="center">
